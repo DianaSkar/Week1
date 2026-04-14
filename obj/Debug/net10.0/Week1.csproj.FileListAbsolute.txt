@@ -1,0 +1,14 @@
+C:\MyProjects\Week1\bin\Debug\net10.0\Week1.exe
+C:\MyProjects\Week1\bin\Debug\net10.0\Week1.deps.json
+C:\MyProjects\Week1\bin\Debug\net10.0\Week1.runtimeconfig.json
+C:\MyProjects\Week1\bin\Debug\net10.0\Week1.dll
+C:\MyProjects\Week1\bin\Debug\net10.0\Week1.pdb
+C:\MyProjects\Week1\obj\Debug\net10.0\Week1.GeneratedMSBuildEditorConfig.editorconfig
+C:\MyProjects\Week1\obj\Debug\net10.0\Week1.AssemblyInfoInputs.cache
+C:\MyProjects\Week1\obj\Debug\net10.0\Week1.AssemblyInfo.cs
+C:\MyProjects\Week1\obj\Debug\net10.0\Week1.csproj.CoreCompileInputs.cache
+C:\MyProjects\Week1\obj\Debug\net10.0\Week1.dll
+C:\MyProjects\Week1\obj\Debug\net10.0\refint\Week1.dll
+C:\MyProjects\Week1\obj\Debug\net10.0\Week1.pdb
+C:\MyProjects\Week1\obj\Debug\net10.0\Week1.genruntimeconfig.cache
+C:\MyProjects\Week1\obj\Debug\net10.0\ref\Week1.dll
